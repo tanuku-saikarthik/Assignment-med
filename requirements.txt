@@ -1,0 +1,7 @@
+pandas
+faiss-cpu
+nltk
+sentence-transformers
+keybert
+pdfplumber
+environ

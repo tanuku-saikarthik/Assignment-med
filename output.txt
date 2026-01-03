@@ -1,0 +1,179 @@
+[nltk_data] Downloading package punkt to /root/nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package stopwords to /root/nltk_data...
+[nltk_data]   Package stopwords is already up-to-date!
+Loading CPT Excel: /content/ob_cpt_df.xlsx
+CPT rows loaded: 33
+Loading embedding model: sentence-transformers/all-mpnet-base-v2
+Initializing KeyBERT with same embedding model...
+Built CPT keyword-documents: 33
+CPT embeddings shape: (33, 768)
+CPT FAISS index size: 33
+Loading ICD Excel: /content/ob_icd_df.xlsx
+ICD rows loaded: 170
+ICD codes loaded into lookup: 170
+Found 4 reports in PDF
+
+--- Processing report 1 ---
+{
+  "report": 1,
+  "structured": {
+    "diagnoses": [
+      "Pelvic pain",
+      "Burning with urination",
+      "Menorrhagia with regular cycle",
+      "Prothrombin G20210A mutation"
+    ],
+    "labs": [
+      "urine culture, routine",
+      "urinalysis, dipstick, auto"
+    ],
+    "imaging": [
+      "ultrasound"
+    ],
+    "vaccines": [],
+    "procedures": [],
+    "depression_screenings": []
+  },
+  "visit_code": {
+    "code": "99213",
+    "visit_type": "office",
+    "new_est": "est",
+    "age_min": 0,
+    "age_max": 120,
+    "time_min": 20,
+    "time_max": 29
+  },
+  "top_cpt_candidates": [
+    "99459",
+    "81003",
+    "81002"
+  ],
+  "icd_codes": [
+    "R10.20",
+    "R30.0",
+    "N92.0",
+    "D68.52"
+  ]
+}
+
+--- Processing report 2 ---
+{
+  "report": 2,
+  "structured": {
+    "diagnoses": [
+      "Left ovarian cyst",
+      "Vaginal spotting",
+      "Secondary dysmenorrhea",
+      "Oral contraceptive use",
+      "Family history of ovarian cancer"
+    ],
+    "labs": [
+      "CBC",
+      "lipase",
+      "CMP",
+      "urinalysis",
+      "urine pregnancy test"
+    ],
+    "imaging": [
+      "Pelvic ultrasound",
+      "CT abdomen and pelvis"
+    ],
+    "vaccines": [],
+    "procedures": [],
+    "depression_screenings": []
+  },
+  "visit_code": {
+    "code": "99214",
+    "visit_type": "office",
+    "new_est": "est",
+    "age_min": 0,
+    "age_max": 120,
+    "time_min": 30,
+    "time_max": 39
+  },
+  "top_cpt_candidates": [
+    "99459",
+    "81025"
+  ],
+  "icd_codes": [
+    "N83.202",
+    "N93.9",
+    "N94.5",
+    "Z30.41",
+    "Z80.41"
+  ]
+}
+
+--- Processing report 3 ---
+{
+  "report": 3,
+  "structured": {
+    "diagnoses": [],
+    "labs": [
+      "pregnancy test, urine"
+    ],
+    "imaging": [],
+    "vaccines": [],
+    "procedures": [
+      "iud insertion"
+    ],
+    "depression_screenings": []
+  },
+  "visit_code": {
+    "code": "99213",
+    "visit_type": "office",
+    "new_est": "est",
+    "age_min": 0,
+    "age_max": 120,
+    "time_min": 20,
+    "time_max": 29
+  },
+  "top_cpt_candidates": [
+    "81025"
+  ],
+  "icd_codes": [
+    "Z72.51",
+    "Z78.9",
+    "Z30.09"
+  ]
+}
+
+--- Processing report 4 ---
+{
+  "report": 4,
+  "structured": {
+    "diagnoses": [
+      "decreased libido",
+      "constipation"
+    ],
+    "labs": [],
+    "imaging": [],
+    "vaccines": [],
+    "procedures": [],
+    "depression_screenings": [
+      "EPDS",
+      "PHQ-2/PHQ-9"
+    ]
+  },
+  "visit_code": {
+    "code": "99213",
+    "visit_type": "office",
+    "new_est": "est",
+    "age_min": 0,
+    "age_max": 120,
+    "time_min": 20,
+    "time_max": 29
+  },
+  "top_cpt_candidates": [
+    "99459"
+  ],
+  "icd_codes": [
+    "Z01.419",
+    "Z12.4",
+    "Z13.31",
+    "Z12.39"
+  ]
+}
+
+All outputs written to: /content/clinical_rag_outputs.json
