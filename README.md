@@ -1,8 +1,5 @@
 # 📘 Clinical RAG Pipeline for OB/GYN Notes (FAISS + OpenRouter)
 
-This README provides **end-to-end, step‑by‑step clarity** of the given Python script. It explains **every minor step**, design choice, data flow, and includes **Mermaid diagrams** so you can fully understand, debug, extend, or defend this system in reviews or research discussions.
-
----
 
 ## 1. 🎯 What This Project Does (High‑Level)
 
