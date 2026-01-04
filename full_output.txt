@@ -1,0 +1,444 @@
+{
+  "report_1": {
+    "structured_llm": {
+      "diagnoses": [
+        "Pelvic pain",
+        "Burning with urination",
+        "Menorrhagia with regular cycle",
+        "Prothrombin G20210A mutation",
+        "Anemia"
+      ],
+      "labs": [
+        "urine culture, routine",
+        "urinalysis, dipstick, auto"
+      ],
+      "imaging": [
+        "ultrasound"
+      ],
+      "vaccines": [
+        "HPV vaccine"
+      ],
+      "procedures": [],
+      "depression_screenings": []
+    },
+    "visit_code": {
+      "code": "99213",
+      "visit_type": "office",
+      "new_est": "est",
+      "age_min": 0,
+      "age_max": 120,
+      "time_min": 20,
+      "time_max": 29
+    },
+    "visit_parsed": {
+      "age": null,
+      "is_new_patient": null,
+      "is_preventive_visit": null,
+      "time_minutes": null
+    },
+    "cpt_other_codes": [
+      {
+        "CPT_Code": "99459",
+        "score_sum": 1.4881710776742898,
+        "best_score": 0.5321749687194824,
+        "causing_text_parts": [
+          "urinalysis, dipstick, auto",
+          "Pelvic pain",
+          "Report 1: Chief Complaint/ HPI Chief Complaint: *GYN PROBLEM (EST PATIENT) here for pelvic painhere for pelvic pain reports pain in lower right quadgrant x 3-4 months. She reports pain is increased with ovulation. also rierports infrequent burning with urination on and off. Lightening bold pain during cycle Some menorrhea has a hx of Prothrombin 20210A LNMP 10/25/25x 5 days. History Medications: None recorded. allergies: Reviewed Allergies NKDA Family History: Mother - Blood coagulation disorder Maternal Aunt - Blood coagulation disorder Maternal Grandmother - Blood coagulation disorder Social History: Reviewed Social History Relationships and Sexuality What is your relationship status?: Committed Partner(s) Spouses/Partners Assigned sex at birth:: Male Spouses/Partners Identify as:: Identify as Male Substance Use Do you or have you ever smoked tobacco?: Never smoker Do you or have you ever used any other forms of tobacco or nicotine?: No Has tobacco cessation counseling been provided?: No What is your level of alcohol consumption?: Occasional How many times per week do you consume alcohol?: Less than 1 time per week How many days in the past year have you consumed 4 or more drinks? : 0 Do you use any illicit or recreational drugs?: No How many times in the past year have you used an illegal drug or used a prescription medication for nonmedical reasons?: 0 What is your level of caffeine consumption?: Occasional Diet and Exercise What type of diet are you following?: Vegetarian Education and Occupation What is the highest grade or level of school you have completed or the highest degree you have received?: Bachelor's degree (e.g., BA, AB, BS) Are you currently in school?: No Are you currently employed?: Yes Advance Directive Do you have an advance directive?: No Is blood transfusion acceptable in an emergency?: Yes Gender Identity and LGBTQ Identity Gender identity: Identifies as Female Assigned sex at birth: Female Pronouns: she/her First name used: ERICA Sexual orientation: Straight or heterosexual Surgical History: GYN History: Reviewed GYN History Date of LMP: 10-25- 2025. Current Birth Control Method:: condoms. Menstrual Cycle Length (days): 5. Date of Last Pap Smear: 09-08-2025. History of Abnormal PAP: N. History of HPV: N. HPV Vaccine: not completed. History of Cervical Dysplasia: N. History of Vulvar Dysplasia: N. History of Sexually Transmitted Infection: N. Do you have history of sexual trauma?: N. Sexually Active?: Y. Age at first intercourse: 20. Total lifetime partners: less than 5. Age at Menarche:: 13. Post Menopausal Hormone Therapy User: never. History of Endometriosis: N. History of Fibroids: N. History of Infertility: N. History of Recurrent Ovarian Cysts: N. History of PCOS: N. History of Dysmenorrhea: N. Diethylstilbestrol (DES) exposed daughters of women who took DES during pregnancy?: N. Are your cycles regular?: Y. Do you have problems with your cycle?: Y. Do you have problems with contraception?: N. Obstetric History: Reviewed Obstetric History Past Pregnancies: Past Pregnancies: Reviewed Past Medical History Hematology- Anemia: Y Ortho-Other: Y Diagnosis 1. Pelvic pain 2. Burning with urination 3. Menorrhagia with regular cycle 4. Prothrombin G20210A mutation ROS ROS as noted in the HPI Physical Exam Constitutional: General Appearance: healthy-appearing, well-nourished, and well-developed. Back: Appearance: normal. Palpation: no costovertebral angle tenderness. Abdomen: Inspection/Palpation/Auscultation: no tenderness, rebound, guarding, hepatomegaly, splenomegaly, or CVA tenderness and soft and non-distended. Hernia: none palpated; Lower right quadrant some increased pain.. Skin: Appearance: no rashes or lesions. Assessment 1. pelvic pain r10.20: pelvic and perineal pain unspecified side 2. burning with urination r30.0: dysuria urine culture, routine - specimen source: urine source: urine urinalysis, dipstick, auto 3. menorrhagia with regular cycle n92.0: excessive and frequent menstruation with regular cycle 4. prothrombin g20210a mutation d68.52: prothrombin gene mutation urinalysis, dipstick, auto analyte result ref range: s.g. 1.000-1.030, ph 5-8, uro 0.2-1, appearance clear, color pale to dark yellow, o/w neg source clean catch glucose (mg/dl) negative bilirubin negative ketones negative specific gravity 1.020 blood negative ph 5.5 protein trace urobilinogen (eu/dl) 0.2 nitrite negative leukocytes negative appearance dark yellow color clear patient instructions f/u for pelvic us discussion notes consider pop and larc options, leaning towards nexplanon-given pamphlet to review. in the interim continue to track s.s.' use nsaids as needed and heating pads. f.u for us and appt to review results. Screening : Procedure no information found Plan consider POP and LARC options, Leaning towards nexplanon-given pamphlet to review. In the interim continue to track s.s.' Use NSAIDS as needed and heating pads. F.u for US and appt to review results. Summary and Recommendations consider POP and LARC options, Leaning towards nexplanon-given pamphlet to review. In the interim continue to track s.s.' Use NSAIDS as needed and heating pads. F.u for US and appt to review results. return to office: christina mcmillan, aprn for gyn est at cc001_cfwh_denbigh on 12/03/2025 at 09:20 am cc001_ultrasound for ultrasound gyn at cc001_cfwh_denbigh on 12/03/2025 at 08:30 am",
+          "urine culture, routine"
+        ],
+        "example_short_descriptor": "Pelvic Examination",
+        "best_text_excerpt": "pelvic examination ; pelvic ; examination"
+      },
+      {
+        "CPT_Code": "81003",
+        "score_sum": 0.9749890327453612,
+        "best_score": 0.680273675918579,
+        "causing_text_parts": [
+          "urinalysis, dipstick, auto",
+          "urine culture, routine"
+        ],
+        "example_short_descriptor": "Urinalysis Auto W/O Scope",
+        "best_text_excerpt": "urinalysis auto scope ; urinalysis auto ; urinalysis ; auto scope ; auto"
+      },
+      {
+        "CPT_Code": "81002",
+        "score_sum": 0.8108800053596497,
+        "best_score": 0.5069001674652099,
+        "causing_text_parts": [
+          "urinalysis, dipstick, auto",
+          "urine culture, routine"
+        ],
+        "example_short_descriptor": "Urinalysis Nonauto W/O Scope",
+        "best_text_excerpt": "urinalysis nonauto scope ; urinalysis nonauto ; urinalysis ; nonauto scope ; nonauto"
+      },
+      {
+        "CPT_Code": "90651",
+        "score_sum": 0.7196820080280304,
+        "best_score": 0.7196820080280304,
+        "causing_text_parts": [
+          "HPV vaccine"
+        ],
+        "example_short_descriptor": "9Vhpv Vaccine 2/3 Dose Im",
+        "best_text_excerpt": "9vhpv vaccine dose ; 9vhpv vaccine ; vaccine dose im ; vaccine dose ; vaccine"
+      },
+      {
+        "CPT_Code": "90658",
+        "score_sum": 0.4538524776697158,
+        "best_score": 0.4538524776697158,
+        "causing_text_parts": [
+          "HPV vaccine"
+        ],
+        "example_short_descriptor": "Iiv3 Vaccine Splt 0.5 Ml Im",
+        "best_text_excerpt": "iiv3 vaccine splt ; vaccine splt ml ; iiv3 vaccine ; vaccine splt ; vaccine"
+      }
+    ],
+    "icd_codes": [
+      {
+        "ICD_Code": "R10.20",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "",
+        "best_text_excerpt": ""
+      },
+      {
+        "ICD_Code": "R30.0",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Dysuria",
+        "best_text_excerpt": "Dysuria"
+      },
+      {
+        "ICD_Code": "N92.0",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Excessive and frequent menstruation with regular cycle",
+        "best_text_excerpt": "Excessive and frequent menstruation with regular cycle"
+      },
+      {
+        "ICD_Code": "D68.52",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "",
+        "best_text_excerpt": ""
+      }
+    ]
+  },
+  "report_2": {
+    "structured_llm": {
+      "diagnoses": [
+        "Left ovarian cyst",
+        "Vaginal spotting",
+        "Secondary dysmenorrhea"
+      ],
+      "labs": [
+        "CBC",
+        "lipase",
+        "CMP",
+        "urinalysis",
+        "UPT"
+      ],
+      "imaging": [
+        "pelvic ultrasound",
+        "CT abdomen and pelvis"
+      ],
+      "vaccines": [],
+      "procedures": [],
+      "depression_screenings": []
+    },
+    "visit_code": {
+      "code": "99214",
+      "visit_type": "office",
+      "new_est": "est",
+      "age_min": 0,
+      "age_max": 120,
+      "time_min": 30,
+      "time_max": 39
+    },
+    "visit_parsed": {
+      "age": 27,
+      "is_new_patient": false,
+      "is_preventive_visit": null,
+      "time_minutes": 30
+    },
+    "cpt_other_codes": [
+      {
+        "CPT_Code": "99459",
+        "score_sum": 1.7727187349485427,
+        "best_score": 0.6279555320739746,
+        "causing_text_parts": [
+          "pelvic ultrasound",
+          "CT abdomen and pelvis",
+          "Vaginal spotting",
+          "Secondary dysmenorrhea",
+          "Report 2: Chief Complaint/ HPI Chief Complaint: *GYN PROBLEM (EST PATIENT) 27 yo pt presents for ER f/u d/t cyst. Pt desires letter to return back to work.27 year old G2P2002 with LMP 11/06/2025 using abstinence for contraception here today for follow up from the ED 10/30/2025. She was seen at Harbor View Medical Center (note in chart) for abrupt onset severe left side pelvic pain. Labs and imaging noted below: 1. Pelvic u/s showed left ovarian cyst 3.3x3.1x3.6cm c/w hemorrhagic ovarian cyst 2. CT of abdomen and pelvis showed left ovarian cystic focus 40x34x40mm; no acute GI tract abnormalities 3. CBC, lipase, CMP WNL. U/s largely WNL with trace ketones and +1 protein noted. UPT negative. She reports the pain was so severe that she could barely move; ultimately pain last about 2.5 hours. This is not the first time she has had this happen. She is very concerned about this as well as heavy, painful and irregular cycles; worried about possibility of ovarian cancer as her PAunt died at age 37 years from this. She does not feel like her concerns in the past have been taken seriously. She has not been able to have intercourse since this happened and has been having dyspareunia for sometime. Review of the chart shows it may have been due to dryness associated with breastfeeding. She is open to hormonal contraception; however, did not do well on the patch (prolonged bleeding) and BCPs in her teens caused weight gain but cannot recall which one she was on. She also has been seeing her psychiatrist and has been newly diagnosed with Bipolar 2 with depressive episodes, GAD, ADD, inattentive type, CPTSD. She has not started any medicaton yet because her provider told her that with certain medications she would never have children. Cannot recall the medications they had discussed. History Medications: Reviewed Medications Name Date Source Anaprox DS 550 mg tablet Take 1 tablet(s) every 12 hours by oral route as needed. 11/12/25 prescribed Kathleen Brown, NP benzonatate 100 mg capsule TAKE 1 CAPSULE BY MOUTH THREE TIMES DAILY AS NEEDED FOR COUGH 11/06/25 filled surescripts doxycycline hyclate 100 mg capsule TAKE 1 CAPSULE BY MOUTH TWICE DAILY 11/06/25 filled surescripts Tylenol Extra Strength 500 mg tablet 1-2 tabs every 6 hours PRN for dysmenorrhea 11/12/25 prescribed Kathleen Brown, NP allergies: Reviewed Allergies NKDA Family History: Maternal Grandfather - Malignant neoplasm of colon Paternal Aunt - Malignant neoplasm of ovary (died age: 37) Mother - Hypertensive disorder Father - Hypertensive disorder Social History: Reviewed Social History Relationships and Sexuality What is your relationship status?: Single (Notes: engaged) Are you sexually active?: Yes Do you use protection during sex?: No How many children do you have?: 2 Substance Use Do you or have you ever smoked tobacco?: Former smoker How much tobacco do you smoke?: None Do you or have you ever used any other forms of tobacco or nicotine?: No Do you or have you ever used e-cigarettes or vape?: Never used electronic cigarettes Do you or have you ever used smokeless tobacco?: Never used smokeless tobacco How much tobacco do you chew?: none What was the date of your most recent tobacco screening?: 11/12/2025 What is your level of alcohol consumption?: None Do you use any illicit or recreational drugs?: No Which illicit or recreational drugs have you used?: none (Notes: former marijuana during menses) What is your level of caffeine consumption?: Occasional Ethnic Background: Black or African American History of domestic violence: No Diet and Exercise What type of diet are you following?: Regular What is your exercise level?: None Education and Occupation What is the highest grade or level of school you have completed or the highest degree you have received?: Some college, no degree Are you currently employed?: No What is your occupation?: sahm Advance Directive Do you have an advance directive?: No Is blood transfusion acceptable in an emergency?: Yes (Notes: 3/5/25 ss, lpn) Public Health and Travel Have you been to an area known to be high risk for COVID-19?: No Home and Environment Have there been any changes to your family or social situation?: No Do you have any pets?: No Do you have smoke and carbon monoxide detectors in your home?: Yes Are you passively exposed to smoke?: No Are there any guns present in your home?: No Do you use sunscreen routinely?: Yes Lifestyle Do you feel stressed (tense, restless, nervous, or anxious, or unable to sleep at night)?: Not at all Do you use your seat belt or car seat routinely?: Yes Other Education: 12 Live alone or with others?: with others Performs monthly self-breast exam?: Y Seat belts used routinely: Yes Gender Identity and LGBTQ Identity Gender identity: Identifies as Female Assigned sex at birth: Female Pronouns: she/her Sexual orientation: Bisexual Surgical History: GYN History: Reviewed GYN History Date of LMP: 11/06/2025. Current Birth Control Method:: None. Date of Last Pap Smear: 03/05/2025 (Notes: Nil). History of Abnormal PAP: N. HPV Vaccine: Not Completed. History of Cervical Dysplasia: N. History of Vulvar Dysplasia: N. History of Sexually Transmitted Infection: N (Notes: no hx of hiv,hpv,hsv, rpr, hep b/c gcc/t). Sexually Active?: Y. Age at first intercourse: 16. Total lifetime partners: Less than 5 (Notes: 5). Date of Last Mammogram: (Notes: never). Date of Last Colonoscopy: (Notes: never). Date of Last bone density: (Notes: never). Date of Last Cholesterol Screening: (Notes: unknown). Date of Last Diabetes Screening: (Notes: unknown). Sexual Orientation: Bisexual. Age at Menarche:: 10. History of Endometriosis: N. History of Fibroids: Y. History of Infertility: N. History of Recurrent Ovarian Cysts: N. History of PCOS: Y. History of Dysmenorrhea: N. HIV Positive: N. Diethylstilbestrol (DES) exposed daughters of women who took DES during pregnancy?: N. HPV Test: Not Applicable. Obstetric History: TOTAL FULL PRE AB. I AB. S ECTOPICS MULTIPLE LIVING 2 2 2 Past Pregnancies: Date # Fetuses GA Wks Labor Length Birth Weight Sex Delivery Type Outcome Anesthesia Delivery Place Preterm Labor Notes Source 04/09/2021 1 37.5 27 hrs. 7 lbs. 0.89 oz. M SVD Full Term Birth Regional- Epidural CC010_TPW_SENTARA LEIGH HOSP_IP N Uncomplicated SVD after IOL for NRFHT. No lacerations to repair. EBL 300 ccs. episode 01/10/2024 1 39.1 6 lbs. 12.6 oz. M SVD Full Term Birth Regional-Epidural CC010_TPW_SENTARA LEIGH HOSP N Active labor. no lac. episode Past Pregnancies: Reviewed Past Medical History Endocrinology- Vitamin Deficiency: Y - vitamin d deficiency Neurology- Headaches/Migraines: Y Notes: Ovarian cyst (left) Diagnosis 1. Left ovarian cyst 2. Vaginal spotting 3. Secondary dysmenorrhea 4. Oral contraceptive use 5. Family history of ovarian cancer ROS Patient reports no fever, no fatigue, and no significant weight loss/gain. She reports no chest pain, no palpitations, no SOB, no orthopnea, and no edema. She reports no heartburn, no indigestion, no difficulty swallowing, no nausea, no vomiting, no abdominal pain, and no bowel movement changes. She reports no hematuria, no abnormal bleeding, no flank pain, no trouble urinating, no incontinence, no rash, no lesion, no discharge, no vaginal odor, and no vaginal itching. She reports no endocrine symptoms. She reports no PMDD symptoms. She reports no menopausal symptoms. She reports no sexual problems. She reports no depression and no alcoholism. Physical Exam Chaperone: Chaperone: present. Constitutional: *General Appearance: healthy-appearing, well-nourished, and well-developed. Genitourinary: Vulva: no erythema, excoriation, discoloration, lesions, vesicles, atrophy, masses, swelling, or tenderness and normal. Mons: no erythema, excoriation, atrophy, lesions, masses, swelling, tenderness, or vesicles/ ulcers and normal. Clitoris: no erythema, excoriation, discoloration, lesions, vesicles, atrophy, masses, swelling, or tenderness and normal. Labia Majora: no erythema, excoriation, atrophy, discoloration, lesions, masses, swelling, tenderness, or vesicles/ ulcers and normal. Labia Minora: no erythema, excoriation, atrophy, discoloration, lesions, vesicles, masses, swelling, or tenderness and normal. Introitus: normal. Bartholin's Gland: normal. *Vagina: no discharge, erythema, atrophy, lesions, ulcers, swelling, masses, tenderness, or prolapse and blood present (scant blood seen c/w reported spotting). *Cervix: no lesions, discharge, bleeding, or cervical motion tenderness and grossly normal and sample taken for culture. *Uterus: normal size and contour and midline, mobile, non-tender, anteverted, and no uterine prolapse. *Urethral Meatus/ Urethra: no discharge, masses, or tenderness and normal meatus and well supported urethra. *Bladder: non-distended, non-tender, and no palpable mass. *Adnexa/Parametria: no tenderness or mass palpable. Psychiatric: *Orientation: to person, place, and time. *Mood and Affect: normal mood and affect and active and alert. Assessment 27 year old g2p2002 with lmp 11/06/2025 using abstinence for contraception here today for follow up from the ed 10/30/2025. she was seen at harbor view medical center (note in chart) for abrupt onset severe left side pelvic pain. labs and imaging noted below: 1. pelvic u/s showed left ovarian cyst 3.3x3.1x3.6cm c/w hemorrhagic ovarian cyst 2. ct of abdomen and pelvis showed left ovarian cystic focus 40x34x40mm; no acute gi tract abnormalities 3. cbc, lipase, cmp wnl. u/s largely wnl with trace ketones and +1 protein noted. upt negative. she reports the pain was so severe that she could barely move; ultimately pain last about 2.5 hours. this is not the first time she has had this happen. she is very concerned about this as well as heavy, painful and irregular cycles; worried about possibility of ovarian cancer as her paunt died at age 37 years from this. she does not feel like her concerns in the past have been taken seriously. she has not been able to have intercourse since this happened and has been having dyspareunia for sometime. review of the chart shows it may have been due to dryness associated with breastfeeding. she is open to hormonal contraception; however, did not do well on the patch (prolonged bleeding) and bcps in her teens caused weight gain but cannot recall which one she was on. she also has been seeing her psychiatrist and has been newly diagnosed with bipolar 2 with depressive episodes, gad, add, inattentive type, cptsd. she has not started any medicaton yet because her provider told her that with certain medications she would never have children. cannot recall the medications they had discussed. 1. left ovarian cyst reviewed records from ed with patient; fortunately hemorrhagic ovarian cysts are considered functional will usually self resolve within 2-3 months w/o intervention. as she had such severe pain plan to repeat u/s in 2-3 weeks. for cyst prevention, regulation of cycles, contraception and reduction in dysmenorrhea, would recommend bcps (has not tolerated patches and prefers to avoid vaginal ring due to on-going painful intercourse). after much discussion about types i recommended pills with low or non-androgenic progesterone. she admits remembering them at the same time daily may be challenging; reviewed option of slynd as it has a 24-hour missed pill window. she is open to trying and would like to start today. quick start reviewed; advised condoms as back up for first pack and allow 3-4 months for regulation and cessation of side effects. 3 sample packs given. for family hx of ovarian ca empower pamphlet given for her consideration; will notify office for an order if she wishes to proceed with that test. reassured that while the ed imaging is not suspicious, we do take her concerns and pain seriously. lastly, advised that i cannot comment on medication specifically without knowing what her provider is considering. advised that in general there are many mental health medications that are considered appropriate in pregnancy; however, if/when the time comes to consider a pregnancy she will need to consider risk/benefit profile. there are very few medications that are strictly contraindicated. i would recommend a med consult with evms/mfm if patient considering pregnancy while on mental health medications. patient happy with plan of care. total of 30 minutes involved in face-to-face and non-face-to-face time completing the encounter, including preparation to see the patient, reviewing test results, obtaining and reviewing medical history, counseling and educating the patient, ordering medications/tests/procedures, interpreting and communicating results of testing with the patient, care coordination, and documenting the health record. n83.202: unspecified ovarian cyst, left side 2. vaginal spotting n93.9: abnormal uterine and vaginal bleeding, unspecified ct, ng, trich vag by naa - specimen source: vaginal source: vaginal 3. secondary dysmenorrhea n94.5: secondary dysmenorrhea anaprox ds 550 mg tablet - take 1 tablet(s) every 12 hours by oral route as needed. qty: (30) tablet refills: 0 pharmacy: walgreens drug store #05783 tylenol extra strength 500 mg tablet - 1-2 tabs every 6 hours prn for dysmenorrhea qty: (30) tablet refills: 0 pharmacy: walgreens drug store #05783 4. oral contraceptive use gave 3 sample packs of slynd z30.41: encounter for surveillance of contraceptive pills 5. family history of ovarian cancer - onset: 11/12/2025 z80.41: family history of malignant neoplasm of ovary Screening : Procedure no information found Plan no information found Summary and Recommendations return to office: kathleen brown, np for gyn est at cc010_tpw_healthy way on 12/04/2025 at 11:30 am cc010_hw_ultrasound_2 for ultrasound gyn at cc010_tpw_healthy way on 12/04/2025 at 10:15 am to see kathleen brown, np for annual est at cc010_tpw_healthy way on or around 03/05/2026"
+        ],
+        "example_short_descriptor": "Pelvic Examination",
+        "best_text_excerpt": "pelvic examination ; pelvic ; examination"
+      }
+    ],
+    "icd_codes": [
+      {
+        "ICD_Code": "N83.202",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "",
+        "best_text_excerpt": ""
+      },
+      {
+        "ICD_Code": "N93.9",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Abnormal uterine and vaginal bleeding, unspecified",
+        "best_text_excerpt": "Abnormal uterine and vaginal bleeding, unspecified"
+      },
+      {
+        "ICD_Code": "N94.5",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Secondary dysmenorrhea",
+        "best_text_excerpt": "Secondary dysmenorrhea"
+      },
+      {
+        "ICD_Code": "Z30.41",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Encounter for surveillance of contraceptive pills",
+        "best_text_excerpt": "Encounter for surveillance of contraceptive pills"
+      },
+      {
+        "ICD_Code": "Z80.41",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Family history of malignant neoplasm of ovary",
+        "best_text_excerpt": "Family history of malignant neoplasm of ovary"
+      }
+    ]
+  },
+  "report_3": {
+    "structured_llm": {
+      "diagnoses": [
+        "Unprotected sexual intercourse",
+        "Procedure indicated",
+        "Birth control counseling"
+      ],
+      "labs": [
+        "pregnancy test"
+      ],
+      "imaging": [],
+      "vaccines": [
+        "HPV Vaccine"
+      ],
+      "procedures": [
+        "IUD insertion"
+      ],
+      "depression_screenings": []
+    },
+    "visit_code": {
+      "code": "99213",
+      "visit_type": "office",
+      "new_est": "est",
+      "age_min": 0,
+      "age_max": 120,
+      "time_min": 20,
+      "time_max": 29
+    },
+    "visit_parsed": {
+      "age": 53,
+      "is_new_patient": null,
+      "is_preventive_visit": null,
+      "time_minutes": null
+    },
+    "cpt_other_codes": [
+      {
+        "CPT_Code": "81025",
+        "score_sum": 1.1509010474053387,
+        "best_score": 0.9271279573440552,
+        "causing_text_parts": [
+          "pregnancy test",
+          "Report 3: Chief Complaint/ HPI Chief Complaint: *GYN PROBLEM (EST PATIENT)Pt here for evaluation. States took plan B in August and had 2 periods in August. Denies period at all in September. October had period, and then started this month a week late (started yesterday). Prior to plan B, periods always regular. Has not taken any UPTs recently but took some in September and were negative. Pt states she has had intercourse since taking pregnancy tests. Pt denies using birth control of any kind. History Medications: Reviewed Medications Name Date Source diazePAM 10 mg tablet Take 1 tablets by mouth 1/2 hour prior to procedure 11/13/25 prescribed CAROLINE WELCHMAN, MD doxycycline hyclate 100 mg capsule Take 1 capsule(s) twice a day by oral route for 7 days. 06/27/25 prescribed STEPHANIE L QUINN Ella 30 mg tablet Take 1 tablet(s) by oral route. 11/13/25 prescribed CAROLINE WELCHMAN, MD moxifloxacin 400 mg tablet Take 1 tablet(s) every day by oral route for 7 days. 06/27/25 prescribed STEPHANIE L QUINN promethazine 25 mg tablet Take 1 tablet(s) every day by oral route. Note: Take 1 tablets by mouth 1/2 hour prior to procedure 11/13/25 prescribed CAROLINE WELCHMAN, MD allergies: Allergies not reviewed (last reviewed 06/24/2025) NKDA Family History: Father - Heart disease - Myocardial infarction (died age: 53) Paternal Grandfather - Myocardial infarction Social History: Social History not reviewed (last reviewed 06/24/2025) Relationships and Sexuality What is your relationship status?: Single Are you sexually active?: Yes Substance Use Do you or have you ever smoked tobacco?: Former smoker How much tobacco do you smoke?: None Do you or have you ever used any other forms of tobacco or nicotine?: Yes Do you or have you ever used e-cigarettes or vape?: Current user of electronic cigarettes What is your level of alcohol consumption?: Occasional Do you use any illicit or recreational drugs?: No Ethnic Background: White or Caucasian Education and Occupation Are you currently employed?: Yes Gender Identity and LGBTQ Identity Gender identity: Identifies as Female Assigned sex at birth: Unknown First name used: AVA Surgical History: GYN History: GYN History not reviewed (last reviewed 06/24/2025) Date of LMP: 05/30/2025. Current Birth Control Method:: Condoms. Menstrual Cycle Length (days): (Notes: regular, heavy at first, tampon q 4 hours). HPV Vaccine: Not Completed (Notes: 2/ of 3, 2019.). History of Sexually Transmitted Infection: N. Sexually Active?: Y. Sexual Orientation: Heterosexual. Age at Menarche:: 13. History of Dysmenorrhea: Y (Notes: Mild. Alleviated with midol/heating pad.). Obstetric History: Obstetric History not reviewed (last reviewed 06/24/2025) Past Pregnancies: Past Pregnancies: Past Medical History not reviewed (last reviewed 04/29/2024) Diagnosis 1. Unprotected sexual intercourse 2. Procedure indicated 3. Birth control counseling ROS no information found Physical Exam Constitutional: General Appearance: healthy-appearing, well-nourished, and well- developed. Head: Head: normocephalic. Eyes: Eye Exam: normal. Ears, Nose, Throat: Ears: normal. Nose: no edema, erythema, or nasal discharge. Oral Cavity: general condition: good. Neck: Thyroid: no obvious enlargement. Lungs: Peripheral Vascular: no varicosities or edema. Respiratory Effort: no accessory muscle usage or intercostal retractions. Abdomen: Inspection/Palpation/Auscultation: no obvious distention. Back: Appearance/Palpation: normal. Extremities: Legs: normal. Arms: normal. Skin: Appearance: no obvious rashes or lesions. Neurological System: Impressions motor: no deficits and sensory: no deficits. Psychiatric: Orientation: to person and time. Mood and Affect: normal mood and affect and active and alert. Assessment 1. unprotected sexual intercourse patient counseled on ulipristal acetate 30mg single dose for emergency contraception. instructed to take one tablet orally as soon as possible, ideally within 72 hours but effective up to 120 hours (5 days) after unprotected intercourse or contraceptive failure. advised that efficacy decreases with time from intercourse. z72.51: high risk heterosexual behavior pregnancy test, urine ella 30 mg tablet - take 1 tablet(s) by oral route. qty: (1) tablet refills: 0 pharmacy: kroger pharmacy 02900322 2. procedure indicated z78.9: other specified health status diazepam 10 mg tablet - take 1 tablets by mouth 1/2 hour prior to procedure qty: (1) tablet refills: 0 pharmacy: kroger pharmacy 02900322 promethazine 25 mg tablet - take 1 tablet(s) every day by oral route. qty: (1) tablet refills: 0 pharmacy: kroger pharmacy 02900322 3. birth control counseling z30.09: encounter for other general counseling and advice on contraception discussion notes we discussed available forms of contraception (condoms/diaphragm, spermicides, combined ocps, progestin only ocps, vaginal ring, patch, depot-provera, hormonal and non hormonal iuds, nexplanon, and sterilization methods. we specifically reviewed their respective effectiveness, anticipated bleeding profiles, risks/benefits, etc. back up contraception and emergency contraception discussed. importance of sti protection with barrier protection reviewed. pt opted for kyleena Screening : Procedure no information found Plan We discussed available forms of contraception (condoms/diaphragm, spermicides, combined OCPs, progestin only OCPs, vaginal ring, patch, depot-provera, hormonal and non hormonal IUDs, Nexplanon, and sterilization methods. We specifically reviewed their respective effectiveness, anticipated bleeding profiles, risks/benefits, etc. Back up contraception and emergency contraception discussed. Importance of STI protection with barrier protection reviewed. Pt opted for Kyleena Summary and Recommendations We discussed available forms of contraception (condoms/diaphragm, spermicides, combined OCPs, progestin only OCPs, vaginal ring, patch, depot-provera, hormonal and non hormonal IUDs, Nexplanon, and sterilization methods. We specifically reviewed their respective effectiveness, anticipated bleeding profiles, risks/benefits, etc. Back up contraception and emergency contraception discussed. Importance of STI protection with barrier protection reviewed. Pt opted for Kyleena return to office: to see caroline welchman, md for iud insertion at cc019_highland avenue on or around 11/27/2025 to see stephanie l quinn for annual at cc019_highland avenue on or around 06/24/2026"
+        ],
+        "example_short_descriptor": "Urine Pregnancy Test",
+        "best_text_excerpt": "urine pregnancy test ; pregnancy test ; urine pregnancy ; urine ; test"
+      },
+      {
+        "CPT_Code": "90651",
+        "score_sum": 0.7196820080280304,
+        "best_score": 0.7196820080280304,
+        "causing_text_parts": [
+          "HPV Vaccine"
+        ],
+        "example_short_descriptor": "9Vhpv Vaccine 2/3 Dose Im",
+        "best_text_excerpt": "9vhpv vaccine dose ; 9vhpv vaccine ; vaccine dose im ; vaccine dose ; vaccine"
+      },
+      {
+        "CPT_Code": "90658",
+        "score_sum": 0.4538524776697158,
+        "best_score": 0.4538524776697158,
+        "causing_text_parts": [
+          "HPV Vaccine"
+        ],
+        "example_short_descriptor": "Iiv3 Vaccine Splt 0.5 Ml Im",
+        "best_text_excerpt": "iiv3 vaccine splt ; vaccine splt ml ; iiv3 vaccine ; vaccine splt ; vaccine"
+      }
+    ],
+    "icd_codes": [
+      {
+        "ICD_Code": "Z72.51",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "High risk heterosexual behavior",
+        "best_text_excerpt": "High risk heterosexual behavior"
+      },
+      {
+        "ICD_Code": "Z78.9",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "",
+        "best_text_excerpt": ""
+      },
+      {
+        "ICD_Code": "Z30.09",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Encounter for other general counseling and advice on contraception",
+        "best_text_excerpt": "Encounter for other general counseling and advice on contraception"
+      }
+    ]
+  },
+  "report_4": {
+    "structured_llm": {
+      "diagnoses": [
+        "decreased libido",
+        "constipation",
+        "absent menstrual cycle"
+      ],
+      "labs": [],
+      "imaging": [],
+      "vaccines": [],
+      "procedures": [
+        "pelvic examination",
+        "breast examination"
+      ],
+      "depression_screenings": [
+        "PHQ-2/PHQ-9",
+        "EPDS"
+      ],
+      "cpt": "",
+      "icd": [
+        "Z01.419",
+        "Z12.4",
+        "Z13.31",
+        "Z12.39"
+      ],
+      "modifier": null
+    },
+    "visit_code": {
+      "code": "99395",
+      "visit_type": "preventive",
+      "new_est": "est",
+      "age_min": 18,
+      "age_max": 39,
+      "time_min": null,
+      "time_max": null
+    },
+    "visit_parsed": {
+      "age": 30,
+      "is_new_patient": null,
+      "is_preventive_visit": true,
+      "time_minutes": null
+    },
+    "cpt_other_codes": [
+      {
+        "CPT_Code": "99459",
+        "score_sum": 1.9499979076514373,
+        "best_score": 1.1641098916530608,
+        "causing_text_parts": [
+          "breast examination",
+          "Report 4: Chief Complaint/ HPI Chief Complaint: *ANNUAL EXAM 18 - 39 C/o decreased libido and constipation. KW29 year old, G1 P1 who is presenting for an annual exam. LMP pre pregnancy. She reports a absent menstrual cycle. due to breast feeding. currently trying to wean. Patient reports decreased in libido. has no sexual desire and has not had intercourse. does not masturbate. discussed decreased libido is complex and has multiple reasons. patient denies pelvic pain. referred to Rosy app for reference. discussed will revisit 3 months after she has completed stopped breast feeding for labs. patient denies signs of depression. EPDS given and 5. She is not sexually active. She does not desire screening for sexually transmitted infections. She is currently using nothing for contraception and desires to continue. Her last PAP smear was 09/16/2024 and was NIL and no HPV testing completed. desires yearly pap smear. She performs self breast exams monthly. She exercises regularly. She has a PCM and is up to date on routine screening for thyroid, diabetes and lipids. Mammogram NA Colonoscopy NA History Medications: Reviewed Medications Name Date Source Colace 11/14/25 entered Kori Wilson Prenatal 09/16/24 entered Rachelle Jacob (Termed) Vitamin C 11/14/25 entered Kori Wilson ZyrTEC 08/19/24 entered MELANIE KEMBLE CMA allergies: Allergies not reviewed (last reviewed 06/27/2025) CEFIXIME: Hives SUPRAX: Hives Family History: Maternal Aunt - Malignant neoplasm of breast Maternal Grandfather - Malignant neoplasm of stomach Father - Diabetes mellitus - Asthma Social History: Reviewed Social History Relationships and Sexuality What is your relationship status?: Married Spouses/Partners Name:: Derrick History of Abuse Have you ever been or currently are a victim of sexual abuse?: No Have you ever been or currently are a victim of physical abuse?: No Have you ever been or currently are a victim of emotional abuse?: No Substance Use Do you or have you ever smoked tobacco?: Never smoker Do you or have you ever used smokeless tobacco?: Never used smokeless tobacco How much tobacco do you chew?: none What was the date of your most recent tobacco screening?: 11/14/2025 What is your level of alcohol consumption?: None Do you use any illicit or recreational drugs?: No What is your level of caffeine consumption?: Moderate Diet and Exercise What type of diet are you following?: Regular What is your exercise level?: Occasional Education and Occupation What is the highest grade or level of school you have completed or the highest degree you have received?: Master's degree (e.g., MA, MS, MEng, MEd, MSW, MBA) Are you currently employed?: Yes What is your occupation?: Social Worker Advance Directive Is blood transfusion acceptable in an emergency?: Yes Surgical History: GYN History: Reviewed GYN History Date of LMP: 07/14/2024 (Notes: Still pumping, trying to wean). Current Birth Control Method:: Abstinence. Date of Last Pap Smear: 09/16/2024 (Notes: NIL). History of Abnormal PAP: N. History of HPV: N. History of Cervical Dysplasia: N. History of Vulvar Dysplasia: N. History of Sexually Transmitted Infection: N. Do you have history of sexual trauma?: N. Sexually Active?: Y. Age at Menarche:: 12. Post Menopausal Hormone Therapy User: Never. History of Endometriosis: N. History of Fibroids: N. History of Infertility: N. History of Recurrent Ovarian Cysts: N. History of PCOS: N. History of Dysmenorrhea: N. HIV Positive: N. Diethylstilbestrol (DES) exposed daughters of women who took DES during pregnancy?: N. Are your cycles regular?: Y. Do you have problems with your cycle?: N. Do you have problems with contraception?: N. Obstetric History: TOTAL FULL PRE AB. I AB. S ECTOPICS MULTIPLE LIVING 1 1 0 0 0 0 0 1 Past Pregnancies: Date # Fetuses GA Wks Labor Length Birth Weight Sex Delivery Type Outcome Anesthesia Delivery Place Preterm Labor Notes Source 04/03/2025 1 39 F SVD Full Term Birth None PPH episode Past Pregnancies: Reviewed Past Medical History Dermatology-Acne: Y ENT- Seasonal Allergies/Allergic Rhinitis: Y Diagnosis 1. Gynecologic examination 2. Screening for malignant neoplasm of cervix 3. Depression screening 4. Screening for malignant neoplasm of breast ROS Patient reports skin changes. She reports constipation. She reports irregular menses; No period. Currently 8m pp. She reports decreased sex drive. She reports easy bruising. She reports itching and sneezing. She reports no constitutional problems. She reports no HEENT problems. She reports no pulmonary problems. She reports no cardiovascular problems. She reports no genitourinary problems. She reports no endocrine problems. She reports no menopausal problems. She reports no musculoskeletal problems. She reports no neurological problems. She reports no skin problems. She reports no psychiatric problems. Physical Exam Chaperone: Chaperone: present; Kori W. Constitutional: *General Appearance: healthy- appearing, well-nourished, and well-developed. Head: Head: normocephalic. Neck: *Thyroid: no enlargement or nodules and non-tender. Lymph Nodes: *Palpation: normal. Cardiovascular: *Auscultation: RRR and no murmur. Lungs: *Auscultation: clear to auscultation and no wheezing. Inspection: normal and normal respiratory rate. *Breast: Bilateral: no tenderness, skin changes, abnormal nipple secretions, or masses palpable and nipple appearance: normal. Abdomen: *Inspection/Palpation/Auscultation: no tenderness, rebound, guarding, hepatomegaly, or splenomegaly and non-distended and soft. Female Genitalia: Vulva: no masses, atrophy, or lesions. *Vagina: no discharge, erythema, atrophy, lesions, ulcers, swelling, masses, tenderness, prolapse, or blood present and normal. *Cervix: no lesions, discharge, bleeding, or cervical motion tenderness and grossly normal. *Uterus: normal size and contour and midline, mobile, and non-tender. *Urethral Meatus/ Urethra: no discharge, masses, or tenderness and normal meatus. *Bladder: non-distended, non-tender, and no palpable mass. *Adnexa/Parametria: no tenderness or mass palpable. Rectum: *Anus & Perineum: normal perineum and perianal skin and no anal fissure. Extremities: Legs: normal. Arms: normal. Skin: *Appearance: no rashes or lesions. Psychiatric: *Orientation: to person, place, and time. *Mood and Affect: normal mood and affect and active and alert. Assessment 1. gynecologic examination z01.419: encounter for gynecological examination (general) (routine) without abnormal findings image guided (ig) pap w/reflex hpv ascus - specimen source: cervix source: cervical method / type of collection: brush/spatula 2. screening for malignant neoplasm of cervix z12.4: encounter for screening for malignant neoplasm of cervix 3. depression screening - epds 5 z13.31: encounter for screening for depression 4. screening for malignant neoplasm of breast z12.39: encounter for other screening for malignant neoplasm of breast discussion notes patient encouraged to maintain a healthy weight through regular exercise and healthy dietary habits. monthly self breast assessments and recommended preventative health guidelines appropriate for age discussed. (e.g. annual breast and pelvic exam, pap and sti screening, mammogram, bone density study, colonoscopy, etc) patient to f/u with pcp or other specialists for management or age appropriate screening for hypertension, hyperlipidemia, diabetes, and other medical conditions. Screening : Name Score Notes PHQ-2/PHQ-9 3 EPDS 10 Possible Depression Procedure no information found Plan Patient encouraged to maintain a healthy weight through regular exercise and healthy dietary habits. Monthly self breast assessments and recommended preventative health guidelines appropriate for age discussed. (e.g. annual breast and pelvic exam, pap and STI screening, mammogram, bone density study, colonoscopy, etc) Patient to f/u with PCP or other specialists for management or age appropriate screening for hypertension, hyperlipidemia, diabetes, and other medical conditions. Summary and Recommendations Patient encouraged to maintain a healthy weight through regular exercise and healthy dietary habits. Monthly self breast assessments and recommended preventative health guidelines appropriate for age discussed. (e.g. annual breast and pelvic exam, pap and STI screening, mammogram, bone density study, colonoscopy, etc) Patient to f/u with PCP or other specialists for management or age appropriate screening for hypertension, hyperlipidemia, diabetes, and other medical conditions. return to office: rosie ruoxia li m.d. for annual est at cc003_cwc_will o wisp on 11/20/2026 at 09:00 am",
+          "pelvic examination"
+        ],
+        "example_short_descriptor": "Pelvic Examination",
+        "best_text_excerpt": "pelvic examination ; pelvic ; examination"
+      }
+    ],
+    "icd_codes": [
+      {
+        "ICD_Code": "Z01.419",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Encounter for gynecological examination (general) (routine) without abnormal findings",
+        "best_text_excerpt": "Encounter for gynecological examination (general) (routine) without abnormal findings"
+      },
+      {
+        "ICD_Code": "Z12.4",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "",
+        "best_text_excerpt": ""
+      },
+      {
+        "ICD_Code": "Z13.31",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "Encounter for screening for depression",
+        "best_text_excerpt": "Encounter for screening for depression"
+      },
+      {
+        "ICD_Code": "Z12.39",
+        "score_sum": 1.0,
+        "best_score": 1.0,
+        "causing_text_parts": [
+          "explicit_in_note"
+        ],
+        "example_short_descriptor": "",
+        "best_text_excerpt": ""
+      }
+    ]
+  }
+}
